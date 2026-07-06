@@ -180,8 +180,8 @@ github.com/plexusone/omniretrieve v0.3.0 h1:0Nm+hrt7Qj3ziDlKg2JlEgEmY7+G9ndYDf04
 github.com/plexusone/omniretrieve v0.3.0/go.mod h1:Ti/SzUb7oeqqE4ZS7iEk/dIXonCG7/jgv4g/IGRq4C4=
 github.com/plexusone/omniserp v0.9.0 h1:5E29+gnclbuDA3Oj16Gnh4lRCTkmlcupdpfFUOF2W6s=
 github.com/plexusone/omniserp v0.9.0/go.mod h1:xQ6ULoxBIEzbpjNCMuIoSyVVWNJoW1dyS016dx2jFjA=
-github.com/plexusone/omniskill v0.9.0 h1:QrOyJ2BWIpYcaW8lTtYxHQUWmLUq4+nAcW9CJ5OImm4=
-github.com/plexusone/omniskill v0.9.0/go.mod h1:L0MW5av6S0EkgGByFMwDmTJBy/7h8ourBmQ5xxM2vQI=
+github.com/plexusone/omniskill v0.10.0 h1:Nd/zfAGPNmnmRGyBhmMgXFS7lYcWbPtrT0k5cP8eOvY=
+github.com/plexusone/omniskill v0.10.0/go.mod h1:L0MW5av6S0EkgGByFMwDmTJBy/7h8ourBmQ5xxM2vQI=
 github.com/plexusone/omnistorage-core v0.5.0 h1:gORFoef2hysWTbn2/ndWoAQFsL0PRG6pSxNvTdAnPMI=
 github.com/plexusone/omnistorage-core v0.5.0/go.mod h1:YIUrTHj75Z8lSSRE/4ZaLF+DZvLQJGC2OU0ctjPfg8Y=
 github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 h1:Jamvg5psRIccs7FGNTlIRMkT8wgtp5eCXdBlqhYGL6U=

@@ -11,7 +11,7 @@ require (
 	github.com/plexusone/omnillm-core v0.17.0
 	github.com/plexusone/omniretrieve v0.3.0
 	github.com/plexusone/omniserp v0.9.0
-	github.com/plexusone/omniskill v0.9.0
+	github.com/plexusone/omniskill v0.10.0
 	github.com/shopspring/decimal v1.4.0
 	github.com/spf13/cobra v1.10.2
 	github.com/tmc/langchaingo v0.1.14
